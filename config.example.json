@@ -1,0 +1,20 @@
+{
+  "allowed_base": "~/Documents",
+  "quick_roots": [
+    {
+      "label": "Documents",
+      "path": "~/Documents"
+    },
+    {
+      "label": "AI outputs",
+      "path": "~/Documents/outputs"
+    }
+  ],
+  "protected_exact": [
+    "~/Documents/example-project/final-report.pptx"
+  ],
+  "protected_words": [
+    "approved",
+    "master"
+  ]
+}
